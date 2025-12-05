@@ -1,0 +1,21 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "*"
+matplotlib = "*"
+plotly = "*"
+scikit-learn = "*"
+ipykernel = "*"
+sweetviz = "*"
+nbformat = "*"
+numpy = "<2.0"
+statsmodels = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"
+python_full_version = "3.11.9"
